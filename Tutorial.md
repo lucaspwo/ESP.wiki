@@ -27,3 +27,7 @@ _Assumindo que o Python 2.7 está instalado_
 `screen [PORTA] 115200`
 * No Windows:  
 Instalar o [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html)
+
+
+### 5. Adicionar as placas ESP no Arduino IDE
+Inserir `http://arduino.esp8266.com/stable/package_esp8266com_index.json` em Arquivo > Preferências (ou `CTRL + ,`) no campo "URLs Adicionais para Gerenciadores de Placas".
