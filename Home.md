@@ -1,5 +1,4 @@
 ## Página Principal
-***
 
 ## Links úteis:
 * [MicroPython.org](http://micropython.org/)
