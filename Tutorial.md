@@ -3,7 +3,7 @@
   
 ### 1. Obter o firmware
 * Obter o firmware através desse [link](http://micropython.org/download#esp8266), ou
-* Nas pastas Firmware dentro deste repositório.  
+* Na pasta Firmware dentro deste repositório.  
 
 _Recomendado:_
 Em caso de utilizar MicroPython, instalar a [versão 1.8.7](http://micropython.org/resources/firmware/esp8266-20170108-v1.8.7.bin) (mais estável).
