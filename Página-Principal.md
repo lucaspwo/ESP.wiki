@@ -25,3 +25,5 @@ _Assumindo que o Python 2.7 está instalado_
 * No Ubuntu:  
 `sudo apt-get install screen`  
 `screen [PORTA] 115200`
+* No Windows:  
+Instalar o [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html)
