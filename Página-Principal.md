@@ -1,0 +1,27 @@
+## Tutorial para reprogramar o ESP8266
+***
+  
+### 1. Obter o firmware
+* Obter o firmware através desse [link](http://micropython.org/download#esp8266), ou
+* Nas pastas Firmware dentro deste repositório.  
+
+_Recomendado:_
+Em caso de utilizar MicroPython, instalar a [versão 1.8.7](http://micropython.org/resources/firmware/esp8266-20170108-v1.8.7.bin) (mais estável).
+
+
+### 2. Apagar a memória flash
+_Assumindo que o Python 2.7 está instalado_
+* Instalar o esptool:  
+`pip install esptool`
+* Apagar a memória:  
+`esptool.py --port [PORTA] erase_flash`
+  
+  
+### 3. Instalar o novo sistema
+`esptool.py --port [PORTA] --baud 460800 write_flash --flash_size=detect -fm dio 0 [FIRMWARE]`
+  
+  
+### 4. Comunicar via serial
+* No Ubuntu:  
+`sudo apt-get install screen`  
+`screen [PORTA] 115200`
