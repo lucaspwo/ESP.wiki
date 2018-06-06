@@ -1,8 +1,8 @@
 ## Tutorial para reprogramar o ESP8266
   
 ### 1. Obter o firmware
-* Obtenha o firmware MicroPython através desse [link](http://micropython.org/download#esp8266), ou
-* Na [pasta Firmware](https://github.com/lucaspwo/ESP/tree/master/Firmware) dentro deste repositório.  
+* Obtenha o firmware MicroPython através [desse link](http://micropython.org/download#esp8266), ou
+* Baixe os binários do firmware AT ou MicroPython contidos na [pasta Firmware](https://github.com/lucaspwo/ESP/tree/master/Firmware) dentro deste repositório.  
 
 _Recomendado:_
 Em caso de utilizar MicroPython, instalar a [versão 1.8.7](http://micropython.org/resources/firmware/esp8266-20170108-v1.8.7.bin) (mais estável).
@@ -28,7 +28,7 @@ _Dica:_ Dependendo da plataforma (Windows/Prompt ou Linux/Terminal), pode ser ne
 `sudo apt-get install screen`  
 `screen [PORTA] 115200`
 * No Windows:  
-Instalar o [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html)
+Instalar o [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html).
 
 
 ### 5. Adicionar as placas ESP no Arduino IDE
