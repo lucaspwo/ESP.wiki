@@ -10,8 +10,7 @@ Em caso de utilizar MicroPython, instalar a [versão 1.8.7](http://micropython.o
 
 ### 2. Apagar a memória flash
 _Assumindo que o Python 2.7 está instalado_
-* Instalar o pip, caso já não esteja incluído no pacote Python:
-[https://pip.pypa.io/en/stable/installing/](https://pip.pypa.io/en/stable/installing/)
+* Instalar o pip (caso já não esteja incluído no pacote Python) através das instruções no site [https://pip.pypa.io/en/stable/installing/](https://pip.pypa.io/en/stable/installing/), ou executando `sudo apt-get install python-pip` no CLI
 * Instalar o esptool:  
 `pip install esptool`
 * Apagar a memória:  
