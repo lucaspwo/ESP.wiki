@@ -13,10 +13,10 @@ _Assumindo que o Python 2.7 está instalado_
 * Instalar o pip (caso já não esteja incluído no pacote Python) através das instruções no site [https://pip.pypa.io/en/stable/installing/](https://pip.pypa.io/en/stable/installing/), ou executando `sudo apt-get install python-pip` no CLI
 * Instalar o esptool:  
 `pip install esptool`
-* Apagar a memória:  
+* Apagar a memória do ESP:  
 `esptool.py --port [PORTA] erase_flash`
 
-_Dica 1:_ Dependendo da plataforma (Windows/Prompt ou Linux/Terminal), pode ser necessário **remover** a extensão .py para executar o esptool.
+_Dica 1:_ Dependendo da plataforma (Windows/Prompt ou Linux/Terminal), pode ser necessário **remover** a extensão `.py` para executar o esptool.
 
 _Dica 2:_ Pode ser necessário reiniciar a placa em modo de gravação, segurando o botão FLASH enquanto reinicia com o botão RST ou manter o pino referente ao GPIO 0 em nível lógico baixo (GND), para iniciar o processo de escrita do firmware.
   
