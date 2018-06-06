@@ -1,4 +1,4 @@
-## Tutorial para reprogramar o ESP8266
+## Tutorial para reprogramar o firmware do ESP8266-12E
   
 ### 1. Obter o firmware
 * Obtenha o firmware MicroPython através [desse link](http://micropython.org/download#esp8266), ou
