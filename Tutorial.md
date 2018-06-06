@@ -1,8 +1,8 @@
 ## Tutorial para reprogramar o ESP8266
   
 ### 1. Obter o firmware
-* Obter o firmware através desse [link](http://micropython.org/download#esp8266), ou
-* Na pasta Firmware dentro deste repositório.  
+* Obtenha o firmware através desse [link](http://micropython.org/download#esp8266), ou
+* Na [pasta Firmware](https://github.com/lucaspwo/ESP/tree/master/Firmware) dentro deste repositório.  
 
 _Recomendado:_
 Em caso de utilizar MicroPython, instalar a [versão 1.8.7](http://micropython.org/resources/firmware/esp8266-20170108-v1.8.7.bin) (mais estável).
