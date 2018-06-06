@@ -15,6 +15,8 @@ _Assumindo que o Python 2.7 está instalado_
 `pip install esptool`
 * Apagar a memória:  
 `esptool.py --port [PORTA] erase_flash`
+
+_Dica:_ Dependendo da plataforma (Windows/Prompt ou Linux/Terminal), pode ser necessário **remover** a extensão .py para executar o esptool.
   
   
 ### 3. Instalar o novo sistema
